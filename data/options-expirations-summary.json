@@ -2605,6 +2605,16 @@
         "isMonthly": false
     },
     {
+        "expiration": "2027-01-06",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
+        "expiration": "2027-01-07",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
         "expiration": "2027-01-08",
         "isWeekly": true,
         "isMonthly": false
@@ -2688,6 +2698,11 @@
         "expiration": "2027-05-21",
         "isWeekly": true,
         "isMonthly": true
+    },
+    {
+        "expiration": "2027-05-28",
+        "isWeekly": true,
+        "isMonthly": false
     },
     {
         "expiration": "2027-06-16",
