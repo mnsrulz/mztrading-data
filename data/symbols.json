@@ -5484,10 +5484,6 @@
         "symbol": "DUST"
     },
     {
-        "name": "DOUBLEVERIFY HLDGS INC COM",
-        "symbol": "DV"
-    },
-    {
         "name": "DAVITA INC COM",
         "symbol": "DVA"
     },
@@ -7032,7 +7028,7 @@
         "symbol": "FLOW"
     },
     {
-        "name": "Franklin U.S. Large Cap Multifactor Index ETF",
+        "name": "Franklin Core U.S. Enhanced Equity ETF",
         "symbol": "FLQL"
     },
     {
@@ -15862,10 +15858,6 @@
     {
         "name": "REAL REMAX GROUP INC COM NEW",
         "symbol": "REAX"
-    },
-    {
-        "name": "REE AUTOMOTIVE LTD SHS CL A NEW",
-        "symbol": "REEAF"
     },
     {
         "name": "ISHARES TR GLOBAL REIT ETF",
