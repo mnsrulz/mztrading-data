@@ -5400,10 +5400,6 @@
         "symbol": "DSGN"
     },
     {
-        "name": "DISTRIBUTION SOLUTIONS GRP INC COM",
-        "symbol": "DSGR"
-    },
-    {
         "name": "DESCARTES SYS GROUP INC COM",
         "symbol": "DSGX"
     },
@@ -9064,10 +9060,6 @@
         "symbol": "HZN"
     },
     {
-        "name": "MARINEMAX INC COM",
-        "symbol": "HZO"
-    },
-    {
         "name": "INNOVATIVE SOLUTIONS & SUPPORT COM",
         "symbol": "IA"
     },
@@ -9608,7 +9600,7 @@
         "symbol": "INOD"
     },
     {
-        "name": "INFINITY NAT RES INC COM CL A",
+        "name": "INFINITY NAT RES INC COM SHS CL A",
         "symbol": "INR"
     },
     {
@@ -13248,7 +13240,7 @@
         "symbol": "NFTY"
     },
     {
-        "name": "NOVAGOLD RESOURCES INC COM NEW",
+        "name": "NOVAGOLD CORP COM SHS",
         "symbol": "NG"
     },
     {
@@ -14128,7 +14120,7 @@
         "symbol": "OPFI"
     },
     {
-        "name": "COLLPLANT BIOTECHNOLOGIES LTD SHS NEW",
+        "name": "OPTIPHI COMPUTING LTD SHS NEW",
         "symbol": "OPHI"
     },
     {
@@ -14508,7 +14500,7 @@
         "symbol": "PBR"
     },
     {
-        "name": "PERMIAN BASIN RTY TR UNIT BEN INT",
+        "name": "PBT LD & MINERALS INC COM SHS",
         "symbol": "PBT"
     },
     {
@@ -15262,10 +15254,6 @@
     {
         "name": "PARSONS CORP DEL COM",
         "symbol": "PSN"
-    },
-    {
-        "name": "PERSONALIS INC COM",
-        "symbol": "PSNL"
     },
     {
         "name": "POLESTAR AUTOMOTIVE HLDG UK PL SPONSORED ADS",
@@ -19982,10 +19970,6 @@
     {
         "name": "MARRIOTT VACATIONS WORLDWIDE C COM",
         "symbol": "VAC"
-    },
-    {
-        "name": "VALARIS LTD CL A",
-        "symbol": "VAL"
     },
     {
         "name": "VALE S A SPONSORED ADS",
