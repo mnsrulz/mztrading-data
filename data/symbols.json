@@ -396,10 +396,6 @@
         "symbol": "AER"
     },
     {
-        "name": "AES CORP COM",
-        "symbol": "AES"
-    },
-    {
         "name": "ATLAS ENERGY SOLUTIONS INC COM NEW",
         "symbol": "AESI"
     },
@@ -2588,10 +2584,6 @@
         "symbol": "BNS"
     },
     {
-        "name": "BROOKFIELD WEALTH SOL LTD CL A EXCHANGEAB",
-        "symbol": "BNT"
-    },
-    {
         "name": "BENITEC BIOPHARMA INC COM NEW",
         "symbol": "BNTC"
     },
@@ -3094,10 +3086,6 @@
     {
         "name": "CAMTEK LTD ORD",
         "symbol": "CAMT"
-    },
-    {
-        "name": "CANAAN INC SPONSORED ADS",
-        "symbol": "CAN"
     },
     {
         "name": "TEUCRIUM COMMODITY TR SUGAR FD",
@@ -5444,7 +5432,7 @@
         "symbol": "DTM"
     },
     {
-        "name": "Aptus Large Cap Enhanced Yield ETF",
+        "name": "Aptus Enhanced Large Cap ETF",
         "symbol": "DUBS"
     },
     {
@@ -9672,10 +9660,6 @@
         "symbol": "INVX"
     },
     {
-        "name": "INNOVIZ TECHNOLOGIES LTD SHS",
-        "symbol": "INVZ"
-    },
-    {
         "name": "IONIC DIGITAL INC COM CL A",
         "symbol": "IOND"
     },
@@ -9794,10 +9778,6 @@
     {
         "name": "TIDAL TRUST II DEFI DA IREN ETF",
         "symbol": "IRE"
-    },
-    {
-        "name": "THEMES ETF TR LEVERAGE SHS 2X",
-        "symbol": "IREG"
     },
     {
         "name": "IREN LIMITED ORDINARY SHARES",
@@ -10154,10 +10134,6 @@
     {
         "name": "JBS N.V. CL A SHS",
         "symbol": "JBS"
-    },
-    {
-        "name": "SANFILIPPO JOHN B & SON INC COM",
-        "symbol": "JBSS"
     },
     {
         "name": "JBT MAREL CORPORATION COM",
@@ -12580,10 +12556,6 @@
         "symbol": "MPC"
     },
     {
-        "name": "THEMES ETF TR LEVRG SHS 2X LNG",
-        "symbol": "MPG"
-    },
-    {
         "name": "MAPLIGHT THERAPEUTICS INC COM",
         "symbol": "MPLT"
     },
@@ -13672,7 +13644,7 @@
         "symbol": "NVDY"
     },
     {
-        "name": "NAVIGATOR HLDGS LTD SHS",
+        "name": "NAVIGATOR GAS PLC SHS",
         "symbol": "NVGS"
     },
     {
@@ -18608,10 +18580,6 @@
         "symbol": "TEAM"
     },
     {
-        "name": "BIO-TECHNE CORP COM",
-        "symbol": "TECH"
-    },
-    {
         "name": "TECK RESOURCES LTD CL B",
         "symbol": "TECK"
     },
@@ -19920,10 +19888,6 @@
         "symbol": "UUUU"
     },
     {
-        "name": "UNIVERSAL INS HLDGS INC COM",
-        "symbol": "UVE"
-    },
-    {
         "name": "2x Long VIX Futures ETF ",
         "symbol": "UVIX"
     },
@@ -21094,10 +21058,6 @@
     {
         "name": "Corgi AI Cybersecurity ETF",
         "symbol": "XA"
-    },
-    {
-        "name": "DBX ETF TR XTRA ART INT ETF",
-        "symbol": "XAIX"
     },
     {
         "name": "SPDR SERIES TRUST ST STR SP AERO",
