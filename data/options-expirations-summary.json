@@ -2630,6 +2630,11 @@
         "isMonthly": false
     },
     {
+        "expiration": "2027-01-13",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
         "expiration": "2027-01-15",
         "isWeekly": true,
         "isMonthly": true
