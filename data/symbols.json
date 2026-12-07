@@ -2544,7 +2544,7 @@
         "symbol": "BMY"
     },
     {
-        "name": "BROOKFIELD CORP CL A LTD VT SH",
+        "name": "BROOKFIELD CORP LTD CL A LTD VTG SHS",
         "symbol": "BN"
     },
     {
@@ -3086,6 +3086,10 @@
     {
         "name": "CAMTEK LTD ORD",
         "symbol": "CAMT"
+    },
+    {
+        "name": "CANAAN INC SPONSORED ADS",
+        "symbol": "CAN"
     },
     {
         "name": "TEUCRIUM COMMODITY TR SUGAR FD",
@@ -7372,10 +7376,6 @@
         "symbol": "FTGC"
     },
     {
-        "name": "FATHOM HOLDINGS INC COM",
-        "symbol": "FTHM"
-    },
-    {
         "name": "TECHNIPFMC PLC COM",
         "symbol": "FTI"
     },
@@ -8122,10 +8122,6 @@
     {
         "name": "GRAPHIC PACKAGING HLDG CO COM",
         "symbol": "GPK"
-    },
-    {
-        "name": "GRANITE PT MTG TR INC COM STK",
-        "symbol": "GPMT"
     },
     {
         "name": "GLOBAL PMTS INC COM",
@@ -9660,6 +9656,10 @@
         "symbol": "INVX"
     },
     {
+        "name": "INNOVIZ TECHNOLOGIES LTD SHS",
+        "symbol": "INVZ"
+    },
+    {
         "name": "IONIC DIGITAL INC COM CL A",
         "symbol": "IOND"
     },
@@ -9778,6 +9778,10 @@
     {
         "name": "TIDAL TRUST II DEFI DA IREN ETF",
         "symbol": "IRE"
+    },
+    {
+        "name": "THEMES ETF TR LEVERAGE SHS 2X",
+        "symbol": "IREG"
     },
     {
         "name": "IREN LIMITED ORDINARY SHARES",
@@ -10134,6 +10138,10 @@
     {
         "name": "JBS N.V. CL A SHS",
         "symbol": "JBS"
+    },
+    {
+        "name": "SANFILIPPO JOHN B & SON INC COM",
+        "symbol": "JBSS"
     },
     {
         "name": "JBT MAREL CORPORATION COM",
@@ -12556,6 +12564,10 @@
         "symbol": "MPC"
     },
     {
+        "name": "THEMES ETF TR LEVRG SHS 2X LNG",
+        "symbol": "MPG"
+    },
+    {
         "name": "MAPLIGHT THERAPEUTICS INC COM",
         "symbol": "MPLT"
     },
@@ -14110,10 +14122,6 @@
     {
         "name": "WISDOMTREE TR JAPAN OPPOR FD",
         "symbol": "OPPJ"
-    },
-    {
-        "name": "OPERA LTD SPONSORED ADS",
-        "symbol": "OPRA"
     },
     {
         "name": "OPORTUN FINL CORP COM",
@@ -19888,6 +19896,10 @@
         "symbol": "UUUU"
     },
     {
+        "name": "UNIVERSAL INS HLDGS INC COM",
+        "symbol": "UVE"
+    },
+    {
         "name": "2x Long VIX Futures ETF ",
         "symbol": "UVIX"
     },
@@ -21058,6 +21070,10 @@
     {
         "name": "Corgi AI Cybersecurity ETF",
         "symbol": "XA"
+    },
+    {
+        "name": "DBX ETF TR XTRA ART INT ETF",
+        "symbol": "XAIX"
     },
     {
         "name": "SPDR SERIES TRUST ST STR SP AERO",
