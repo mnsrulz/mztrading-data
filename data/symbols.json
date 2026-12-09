@@ -2472,7 +2472,7 @@
         "symbol": "BLND"
     },
     {
-        "name": "BLINK CHARGING CO COM",
+        "name": "BLINK ENERGY CO COM",
         "symbol": "BLNK"
     },
     {
@@ -11204,10 +11204,6 @@
         "symbol": "L"
     },
     {
-        "name": "STANDARD BIOTOOLS INC COM",
-        "symbol": "LAB"
-    },
-    {
         "name": "DIREXION SHARES ETF TRUST DAI BIO BEA ETF",
         "symbol": "LABD"
     },
@@ -17488,10 +17484,6 @@
         "symbol": "SNAP"
     },
     {
-        "name": "SLEEP NUMBER CORP COM",
-        "symbol": "SNBRQ"
-    },
-    {
         "name": "SMART SAND INC COM",
         "symbol": "SND"
     },
@@ -19078,6 +19070,10 @@
     {
         "name": "TRIPADVISOR INC COM",
         "symbol": "TRIP"
+    },
+    {
+        "name": "TREELINE BIOSCIENCES INC COM",
+        "symbol": "TRLN"
     },
     {
         "name": "TRULIEVE CANNABIS CORP SUB VTG SHS",
