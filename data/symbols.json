@@ -1112,6 +1112,10 @@
         "symbol": "ANVS"
     },
     {
+        "name": "AOM (DELAWARE) INC COM NEW",
+        "symbol": "AOMC"
+    },
+    {
         "name": "AON PLC SHS CL A",
         "symbol": "AON"
     },
@@ -13998,10 +14002,6 @@
     {
         "name": "OMEROS CORP COM",
         "symbol": "OMER"
-    },
-    {
-        "name": "ODYSSEY MARINE EXPL INC COM NEW",
-        "symbol": "OMEX"
     },
     {
         "name": "ONEMAIN HLDGS INC COM",
