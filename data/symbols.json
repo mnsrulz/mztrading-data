@@ -12060,10 +12060,6 @@
         "symbol": "MCHP"
     },
     {
-        "name": "Tradr 2X Long MCHP Daily ETF",
-        "symbol": "MCHU"
-    },
-    {
         "name": "MCKESSON CORP COM",
         "symbol": "MCK"
     },
@@ -12594,10 +12590,6 @@
     {
         "name": "EVERSPIN TECHNOLOGIES INC COM",
         "symbol": "MRAM"
-    },
-    {
-        "name": "Tradr 2X Long MRAM Daily ETF",
-        "symbol": "MRAX"
     },
     {
         "name": "MERCURY SYS INC COM",
@@ -13890,10 +13882,6 @@
     {
         "name": "ALPS ETF TR OSHS GBL INTER",
         "symbol": "OGIG"
-    },
-    {
-        "name": "ORGANON & CO COMMON STOCK",
-        "symbol": "OGN"
     },
     {
         "name": "ONE GAS INC COM",
@@ -18090,10 +18078,6 @@
     {
         "name": "STERIS PLC SHS USD",
         "symbol": "STE"
-    },
-    {
-        "name": "STEM INC COM NEW",
-        "symbol": "STEM"
     },
     {
         "name": "STEPSTONE GROUP INC COM CL A",
