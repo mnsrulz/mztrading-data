@@ -2713,5 +2713,10 @@
         "name": "DATA_2026-12-11",
         "optionsAssetUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2026-12-11/options_data.parquet",
         "stocksAssetUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2026-12-11/stock_data.parquet"
+    },
+    {
+        "name": "DATA_2026-12-14",
+        "optionsAssetUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2026-12-14/options_data.parquet",
+        "stocksAssetUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2026-12-14/stock_data.parquet"
     }
 ]
