@@ -1308,10 +1308,6 @@
         "symbol": "ARIS"
     },
     {
-        "name": "ARK 21Shares Bitcoin ETF",
-        "symbol": "ARKB"
-    },
-    {
         "name": "ARK Blockchain & Fintech Innovation ETF",
         "symbol": "ARKF"
     },
@@ -7424,10 +7420,6 @@
         "symbol": "FUL"
     },
     {
-        "name": "FULCRUM THERAPEUTICS INC COM",
-        "symbol": "FULC"
-    },
-    {
         "name": "FULTON FINL CORP PA COM",
         "symbol": "FULT"
     },
@@ -9284,7 +9276,7 @@
         "symbol": "IFRA"
     },
     {
-        "name": "IGC PHARMA INC COM NEW",
+        "name": "IGC PHARMA INC COM SHS",
         "symbol": "IGC"
     },
     {
@@ -11782,10 +11774,6 @@
     {
         "name": "LAS VEGAS SANDS CORP COM",
         "symbol": "LVS"
-    },
-    {
-        "name": "LIVEWIRE GROUP INC COM",
-        "symbol": "LVWR"
     },
     {
         "name": "LAMB WESTON HLDGS INC COM",
@@ -17288,6 +17276,10 @@
         "symbol": "SLSR"
     },
     {
+        "name": "SLATE MEDICINES INC COM SHS",
+        "symbol": "SLTE"
+    },
+    {
         "name": "ISHARES SILVER TR ISHARES",
         "symbol": "SLV"
     },
@@ -18458,6 +18450,10 @@
     {
         "name": "TRUEBLUE INC COM",
         "symbol": "TBI"
+    },
+    {
+        "name": "21shares Bitcoin ETF",
+        "symbol": "TBIT"
     },
     {
         "name": "TABOOLA.COM LTD ORD SHS",
