@@ -1912,10 +1912,6 @@
         "symbol": "BABA"
     },
     {
-        "name": "Roundhill BABA WeeklyPay ETF",
-        "symbol": "BABW"
-    },
-    {
         "name": "GRANITESHARES ETF TR 2X LNG BABA DAL",
         "symbol": "BABX"
     },
@@ -2700,10 +2696,6 @@
         "symbol": "BRKR"
     },
     {
-        "name": "Roundhill BRKB WeeklyPay ETF",
-        "symbol": "BRKW"
-    },
-    {
         "name": "BRILLIANT EARTH GROUP INC CL A COM",
         "symbol": "BRLT"
     },
@@ -2984,10 +2976,6 @@
         "symbol": "BZ"
     },
     {
-        "name": "BLAIZE HLDGS INC COM",
-        "symbol": "BZAI"
-    },
-    {
         "name": "BUZZFEED INC CL A NEW",
         "symbol": "BZFD"
     },
@@ -3018,10 +3006,6 @@
     {
         "name": "CABALETTA BIO INC COM",
         "symbol": "CABA"
-    },
-    {
-        "name": "Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",
-        "symbol": "CABZ"
     },
     {
         "name": "CAMDEN NATL CORP COM",
@@ -3784,7 +3768,7 @@
         "symbol": "CMCSA"
     },
     {
-        "name": "ISHARES U S ETF TR BLOOMBERG ROLL",
+        "name": "ISHARES U S ETF TR BLOOMBERG ENHANC",
         "symbol": "CMDY"
     },
     {
@@ -4090,10 +4074,6 @@
     {
         "name": "COSTCO WHOLESALE CORPORATION COM",
         "symbol": "COST"
-    },
-    {
-        "name": "Roundhill COST WeeklyPay ETF",
-        "symbol": "COSW"
     },
     {
         "name": "COTY INC COM CL A",
@@ -7886,10 +7866,6 @@
     {
         "name": "SPDR GOLD TR GOLD SHS",
         "symbol": "GLD"
-    },
-    {
-        "name": "Roundhill Gold WeeklyPay ETF",
-        "symbol": "GLDW"
     },
     {
         "name": "LIBERTY CAP CORP SER C GCI GROUP",
@@ -11864,10 +11840,6 @@
         "symbol": "MAGA"
     },
     {
-        "name": "Roundhill China Magnificent Seven ETF",
-        "symbol": "MAGC"
-    },
-    {
         "name": "MAGNERA CORP COM SHS",
         "symbol": "MAGN"
     },
@@ -13120,10 +13092,6 @@
         "symbol": "NEOV"
     },
     {
-        "name": "Roundhill Video Games ETF",
-        "symbol": "NERD"
-    },
-    {
         "name": "MINERVA NEUROSCIENCES INC COM NEW",
         "symbol": "NERV"
     },
@@ -13178,10 +13146,6 @@
     {
         "name": "T-Rex 2X Long NFLX Daily Target ETF",
         "symbol": "NFLU"
-    },
-    {
-        "name": "Roundhill NFLX WeeklyPay ETF",
-        "symbol": "NFLW"
     },
     {
         "name": "NETFLIX INC. COM",
@@ -19220,10 +19184,6 @@
         "symbol": "TSSI"
     },
     {
-        "name": "Roundhill Treasury Bond WeeklyPay ETF",
-        "symbol": "TSYW"
-    },
-    {
         "name": "GRANITESHARES ETF TR YIELDBOOST TSLA",
         "symbol": "TSYY"
     },
@@ -19436,10 +19396,6 @@
         "symbol": "UBER"
     },
     {
-        "name": "Roundhill UBER WeeklyPay ETF",
-        "symbol": "UBEW"
-    },
-    {
         "name": "DIREXION SHARES ETF TRUST DAIL ROBO AR ETF",
         "symbol": "UBOT"
     },
@@ -19606,10 +19562,6 @@
     {
         "name": "THEMES ETF TR LEVERAGE SHS 2X",
         "symbol": "UNHG"
-    },
-    {
-        "name": "Roundhill UNH WeeklyPay ETF",
-        "symbol": "UNHW"
     },
     {
         "name": "UNITI GROUP LLC COM SHS",
@@ -19882,10 +19834,6 @@
     {
         "name": "UWM HOLDINGS CORPORATION COM CL A",
         "symbol": "UWMC"
-    },
-    {
-        "name": "Roundhill Uranium ETF",
-        "symbol": "UX"
     },
     {
         "name": "PROSHARES TR ULTRA XRP ETF",
@@ -20696,10 +20644,6 @@
         "symbol": "WEC"
     },
     {
-        "name": "Roundhill Cannabis ETF",
-        "symbol": "WEED"
-    },
-    {
         "name": "WELLTOWER INC COM",
         "symbol": "WELL"
     },
@@ -21050,10 +20994,6 @@
     {
         "name": "XBIOTECH INC COM",
         "symbol": "XBIT"
-    },
-    {
-        "name": "Roundhill Box Spread ETF",
-        "symbol": "XBOX"
     },
     {
         "name": "COLUMBIA ETF TR II EM CORE EX ETF",
