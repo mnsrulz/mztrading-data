@@ -9736,10 +9736,6 @@
         "symbol": "IRD"
     },
     {
-        "name": "IRIDIUM COMMUNICATIONS INC COM",
-        "symbol": "IRDM"
-    },
-    {
         "name": "TIDAL TRUST II DEFI DA IREN ETF",
         "symbol": "IRE"
     },
@@ -13046,10 +13042,6 @@
     {
         "name": "NORDSON CORP COM",
         "symbol": "NDSN"
-    },
-    {
-        "name": "NASDAQ 100 Index",
-        "symbol": "NDX"
     },
     {
         "name": "NOBLE CORP PLC ORD SHS A",
@@ -18332,7 +18324,7 @@
         "symbol": "SYRE"
     },
     {
-        "name": "SYSCO CORP COM",
+        "name": "SYSCO HOLDINGS CORP COM",
         "symbol": "SYY"
     },
     {
@@ -18984,8 +18976,8 @@
         "symbol": "TRI"
     },
     {
-        "name": "TRINITY BIOTECH INVT LTD SPONS ADR NEW",
-        "symbol": "TRIB"
+        "name": "--Placeholder--",
+        "symbol": "TRIBY"
     },
     {
         "name": "TRINITY CAP INC COM",
@@ -21142,10 +21134,6 @@
     {
         "name": "XENCOR INC COM",
         "symbol": "XNCR"
-    },
-    {
-        "name": "Nasdaq-100 Micro Index",
-        "symbol": "XND"
     },
     {
         "name": "XANADU QUANTUM TECHNOLO LTD SUB VTG B",
