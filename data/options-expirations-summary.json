@@ -2670,6 +2670,16 @@
         "isMonthly": false
     },
     {
+        "expiration": "2027-01-26",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
+        "expiration": "2027-01-27",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
         "expiration": "2027-01-29",
         "isWeekly": true,
         "isMonthly": false
