@@ -2825,6 +2825,11 @@
         "isMonthly": true
     },
     {
+        "expiration": "2027-12-31",
+        "isWeekly": true,
+        "isMonthly": false
+    },
+    {
         "expiration": "2028-01-21",
         "isWeekly": true,
         "isMonthly": true
@@ -2865,6 +2870,11 @@
         "isMonthly": true
     },
     {
+        "expiration": "2028-11-17",
+        "isWeekly": true,
+        "isMonthly": true
+    },
+    {
         "expiration": "2028-12-15",
         "isWeekly": true,
         "isMonthly": true
@@ -2901,6 +2911,11 @@
     },
     {
         "expiration": "2031-12-19",
+        "isWeekly": true,
+        "isMonthly": true
+    },
+    {
+        "expiration": "2032-12-17",
         "isWeekly": true,
         "isMonthly": true
     }
