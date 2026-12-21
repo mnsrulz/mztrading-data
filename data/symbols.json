@@ -4184,10 +4184,6 @@
         "symbol": "CQP"
     },
     {
-        "name": "Corgi Quantum Computing ETF",
-        "symbol": "CQTM"
-    },
-    {
         "name": "CRANE COMPANY COMMON STOCK",
         "symbol": "CR"
     },
@@ -11928,10 +11924,6 @@
         "symbol": "MAXI"
     },
     {
-        "name": "MAXEON SOLAR TECHNOLOGIES LTD SHS NEW",
-        "symbol": "MAXNQ"
-    },
-    {
         "name": "MAZE THERAPEUTICS INC COM",
         "symbol": "MAZE"
     },
@@ -12306,10 +12298,6 @@
     {
         "name": "MKS INC. COM",
         "symbol": "MKSI"
-    },
-    {
-        "name": "MARKETAXESS HLDGS INC COM",
-        "symbol": "MKTX"
     },
     {
         "name": "Global X MLCC & Electronic Components ETF",
@@ -13042,6 +13030,10 @@
     {
         "name": "NORDSON CORP COM",
         "symbol": "NDSN"
+    },
+    {
+        "name": "NASDAQ 100 Index",
+        "symbol": "NDX"
     },
     {
         "name": "NOBLE CORP PLC ORD SHS A",
@@ -18976,7 +18968,7 @@
         "symbol": "TRI"
     },
     {
-        "name": "--Placeholder--",
+        "name": "TRINITY BIOTECH PLC SPONS ADR NEW",
         "symbol": "TRIBY"
     },
     {
@@ -21134,6 +21126,10 @@
     {
         "name": "XENCOR INC COM",
         "symbol": "XNCR"
+    },
+    {
+        "name": "Nasdaq-100 Micro Index",
+        "symbol": "XND"
     },
     {
         "name": "XANADU QUANTUM TECHNOLO LTD SUB VTG B",
