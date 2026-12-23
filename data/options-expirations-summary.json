@@ -2700,6 +2700,11 @@
         "isMonthly": false
     },
     {
+        "expiration": "2027-02-08",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
         "expiration": "2027-02-12",
         "isWeekly": true,
         "isMonthly": false
