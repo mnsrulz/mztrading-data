@@ -4397,7 +4397,7 @@
     },
     {
         "name": "CAESARSTONE LTD ORD SHS",
-        "symbol": "CSTE"
+        "symbol": "CSTEQ"
     },
     {
         "name": "CASTLE BIOSCIENCES INC COM",
@@ -11568,10 +11568,6 @@
         "symbol": "LOMA"
     },
     {
-        "name": "LOOP INDS INC COM",
-        "symbol": "LOOP"
-    },
-    {
         "name": "GRAND CANYON ED INC COM",
         "symbol": "LOPE"
     },
@@ -14384,7 +14380,7 @@
         "symbol": "PBR"
     },
     {
-        "name": "PBT LD & MINERALS INC COM SHS",
+        "name": "PBT LD & MINERALS INC CL A COM",
         "symbol": "PBT"
     },
     {
@@ -18474,10 +18470,6 @@
     {
         "name": "T1 ENERGY INC COM NEW",
         "symbol": "TE"
-    },
-    {
-        "name": "TEADS HLDG CO COM",
-        "symbol": "TEAD"
     },
     {
         "name": "ATLASSIAN CORPORATION CL A",
