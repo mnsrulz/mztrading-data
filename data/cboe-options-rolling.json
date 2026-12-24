@@ -89509,5 +89509,6 @@
             "symbol": "FEPI",
             "dt": "2026-12-24"
         }
-    ]
+    ],
+    "openInterestAnomalyUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2026-12-24/options_cboe_oi_anomaly.parquet"
 }
