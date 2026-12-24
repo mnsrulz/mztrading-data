@@ -176,6 +176,10 @@
         "symbol": "ACCO"
     },
     {
+        "name": "ACCELEVATION HOLDINGS CORP COM CL A",
+        "symbol": "ACCV"
+    },
+    {
         "name": "PROFRAC HLDG CORP CLASS A COM",
         "symbol": "ACDC"
     },
@@ -544,7 +548,7 @@
         "symbol": "AIG"
     },
     {
-        "name": "ALBANY INTL CORP CL A",
+        "name": "ALBANY INNOVATIVE MATERIALS IN",
         "symbol": "AIN"
     },
     {
@@ -2176,10 +2180,6 @@
         "symbol": "BEP"
     },
     {
-        "name": "BROOKFIELD RENEWABLE CORP CL A EX SUB VTG",
-        "symbol": "BEPC"
-    },
-    {
         "name": "BETA TECHNOLOGIES INC COM SHS CL A",
         "symbol": "BETA"
     },
@@ -2652,10 +2652,6 @@
         "symbol": "BR"
     },
     {
-        "name": "BRAGG GAMING GROUP INC COM NEW",
-        "symbol": "BRAG"
-    },
-    {
         "name": "BELLRING BRANDS INC COMMON STOCK",
         "symbol": "BRBR"
     },
@@ -2718,6 +2714,10 @@
     {
         "name": "BOOST RUN INC ORD SHS CL A",
         "symbol": "BRUN"
+    },
+    {
+        "name": "BRAVEHEART BIO INC COM SHS",
+        "symbol": "BRVE"
     },
     {
         "name": "BRIXMOR PPTY GROUP INC COM",
@@ -3026,6 +3026,10 @@
     {
         "name": "CONAGRA BRANDS INC COM",
         "symbol": "CAG"
+    },
+    {
+        "name": "CALAMOS ETF TR AUTOC GROWT ETF",
+        "symbol": "CAGE"
     },
     {
         "name": "CARDINAL HEALTH INC COM",
@@ -4396,6 +4400,10 @@
         "symbol": "CSR"
     },
     {
+        "name": "COHEN & STEERS ETF TRUST REAL EST ACT ETF",
+        "symbol": "CSRE"
+    },
+    {
         "name": "CAESARSTONE LTD ORD SHS",
         "symbol": "CSTEQ"
     },
@@ -4478,6 +4486,10 @@
     {
         "name": "CASTOR MARITIME INC SHS",
         "symbol": "CTRM"
+    },
+    {
+        "name": "CITI TRENDS INC COM",
+        "symbol": "CTRN"
     },
     {
         "name": "CTS CORP COM",
@@ -6418,10 +6430,6 @@
     {
         "name": "Corgi Data & Surveillance ETF",
         "symbol": "EYES"
-    },
-    {
-        "name": "EYEPOINT INC COM NEW",
-        "symbol": "EYPT"
     },
     {
         "name": "ISHARES INC MSCI STH AFR ETF",
@@ -9728,10 +9736,6 @@
         "symbol": "IRD"
     },
     {
-        "name": "TIDAL TRUST II DEFI DA IREN ETF",
-        "symbol": "IRE"
-    },
-    {
         "name": "THEMES ETF TR LEVERAGE SHS 2X",
         "symbol": "IREG"
     },
@@ -10898,6 +10902,10 @@
     {
         "name": "KENNAMETAL INC COM",
         "symbol": "KMT"
+    },
+    {
+        "name": "KESTRA MED TECHNOLOGIES LTD SHS",
+        "symbol": "KMTS"
     },
     {
         "name": "CARMAX INC COM",
@@ -12656,6 +12664,10 @@
         "symbol": "MSGK"
     },
     {
+        "name": "MSG RANGERS CORP CLASS A COM STK",
+        "symbol": "MSGR"
+    },
+    {
         "name": "MOTOROLA SOLUTIONS INC COM NEW",
         "symbol": "MSI"
     },
@@ -13222,6 +13234,10 @@
     {
         "name": "VANECK ETF TRUST URANI NUCLE ETF",
         "symbol": "NLR"
+    },
+    {
+        "name": "NETLIST INC COM",
+        "symbol": "NLST"
     },
     {
         "name": "ANNALY CAPITAL MANAGEMENT INC COM NEW",
@@ -15156,12 +15172,20 @@
         "symbol": "PSQH"
     },
     {
+        "name": "PASQAL HLDG SA ORDINARY SHARE",
+        "symbol": "PSQL"
+    },
+    {
         "name": "PROSHARES TR PSHS ULSHT 7-10Y",
         "symbol": "PST"
     },
     {
         "name": "POSTAL REALTY TRUST INC CL A",
         "symbol": "PSTL"
+    },
+    {
+        "name": "PERSHING SQUARE USA LTD COM SHS",
+        "symbol": "PSUS"
     },
     {
         "name": "PHILLIPS 66 COM",
@@ -15322,6 +15346,10 @@
     {
         "name": "TIDAL TRUST II DEFI DA QBTS ETF",
         "symbol": "QBTZ"
+    },
+    {
+        "name": "Roundhill Quantum Computing ETF",
+        "symbol": "QC"
     },
     {
         "name": "FIRST TR EXCHANGE-TRADED FD NAS CLNEDG GREEN",
@@ -17284,6 +17312,10 @@
         "symbol": "SMDD"
     },
     {
+        "name": "DS SMITH PLC SPONSORED ADS",
+        "symbol": "SMDS"
+    },
+    {
         "name": "ProShares S&P SmallCap 600 Dividend Aristocrats ETF",
         "symbol": "SMDV"
     },
@@ -17782,6 +17814,10 @@
     {
         "name": "SPDR SERIES TRUST ST PRT SHO TREAS",
         "symbol": "SPTS"
+    },
+    {
+        "name": "SEAPORT THERAPEUTICS INC COMMON STOCK",
+        "symbol": "SPTX"
     },
     {
         "name": "DIREXION SHARES ETF TRUST DAILY 500 2X ETF",
