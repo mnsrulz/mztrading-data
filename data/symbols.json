@@ -8324,7 +8324,7 @@
         "symbol": "GVIP"
     },
     {
-        "name": "GOTHAM 1000 ETF",
+        "name": "TIDAL TRUST I GOTHAM 1000 ETF",
         "symbol": "GVLU"
     },
     {
@@ -18552,6 +18552,10 @@
         "symbol": "TENX"
     },
     {
+        "name": "TELECOM ARGENTINA SA SPON ADR REP B",
+        "symbol": "TEO"
+    },
+    {
         "name": "TERADYNE INC COM",
         "symbol": "TER"
     },
@@ -20402,6 +20406,10 @@
     {
         "name": "VTEX SHS CL A",
         "symbol": "VTEX"
+    },
+    {
+        "name": "VISTAGEN THERAPEUTICS INC COM",
+        "symbol": "VTGN"
     },
     {
         "name": "VANGUARD INDEX FDS MRNGSTR TTL STK",
