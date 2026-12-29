@@ -828,6 +828,10 @@
         "symbol": "AMBR"
     },
     {
+        "name": "WEREWOLF THERAPEUTICS INC COM",
+        "symbol": "AMBX"
+    },
+    {
         "name": "AMC ENTMT HLDGS INC CL A NEW",
         "symbol": "AMC"
     },
@@ -8746,10 +8750,6 @@
     {
         "name": "HOST DIGITAL INC COM SHS CL A",
         "symbol": "HOST"
-    },
-    {
-        "name": "WEREWOLF THERAPEUTICS INC COM",
-        "symbol": "HOWL"
     },
     {
         "name": "HELMERICH & PAYNE INC COM",
@@ -16784,7 +16784,7 @@
         "symbol": "SERV"
     },
     {
-        "name": "SES AI CORPORATION CL A COM",
+        "name": "SES AI CORPORATION COM SHS CL A",
         "symbol": "SES"
     },
     {
@@ -20294,10 +20294,6 @@
     {
         "name": "VAREX IMAGING CORP COM",
         "symbol": "VREX"
-    },
-    {
-        "name": "VARONIS SYS INC COM",
-        "symbol": "VRNS"
     },
     {
         "name": "INVESCO EXCHANGE-TRADED FD TR VAR RATE PFD",
