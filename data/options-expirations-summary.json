@@ -2735,6 +2735,11 @@
         "isMonthly": true
     },
     {
+        "expiration": "2027-02-22",
+        "isWeekly": false,
+        "isMonthly": false
+    },
+    {
         "expiration": "2027-02-26",
         "isWeekly": true,
         "isMonthly": false
