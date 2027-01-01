@@ -4324,7 +4324,7 @@
         "symbol": "CRSR"
     },
     {
-        "name": "CRITEO S A ORD SHS",
+        "name": "CRITEO HOLDINGS INC",
         "symbol": "CRTO"
     },
     {
@@ -4830,10 +4830,6 @@
     {
         "name": "DOCEBO INC COM",
         "symbol": "DCBO"
-    },
-    {
-        "name": "DOCGO INC COM",
-        "symbol": "DCGO"
     },
     {
         "name": "DAUCH CORP COM",
@@ -6028,7 +6024,7 @@
         "symbol": "EQT"
     },
     {
-        "name": "VALUED ADVISERS TR KOVITZ CORE EQT",
+        "name": "FOCUS CORE EQUITY ETF",
         "symbol": "EQTY"
     },
     {
@@ -6934,10 +6930,6 @@
     {
         "name": "FRANKLIN TEMPLETON ETF TR FRANKLIN FTSE",
         "symbol": "FLEU"
-    },
-    {
-        "name": "FLEX LTD ORD",
-        "symbol": "FLEX"
     },
     {
         "name": "FLAGSTAR BANK NATIONAL ASSOCIA COM NEW",
@@ -8538,10 +8530,6 @@
     {
         "name": "GLOBAL X FDS VDEO GAM ESPRT",
         "symbol": "HERO"
-    },
-    {
-        "name": "HESS MIDSTREAM LP CL A SHS",
-        "symbol": "HESM"
     },
     {
         "name": "ISHARES TR HDG MSCI JAPAN",
@@ -10454,10 +10442,6 @@
     {
         "name": "Palantir Technologies Inc.",
         "symbol": "KBPLT"
-    },
-    {
-        "name": "KBR INC COM",
-        "symbol": "KBR"
     },
     {
         "name": "Super Micro Computer, Inc.",
@@ -12564,7 +12548,7 @@
         "symbol": "MRP"
     },
     {
-        "name": "MARSH & MCLENNAN COS INC COM",
+        "name": "MARSH INC",
         "symbol": "MRSH"
     },
     {
@@ -16316,10 +16300,6 @@
         "symbol": "RWR"
     },
     {
-        "name": "REDWOOD TRUST INC COM",
-        "symbol": "RWT"
-    },
-    {
         "name": "SPDR INDEX SHS FDS ST DOW INTL ETF",
         "symbol": "RWX"
     },
@@ -18426,10 +18406,6 @@
     {
         "name": "PROSHARES TR PSHS ULTSH 20YRS",
         "symbol": "TBT"
-    },
-    {
-        "name": "TRICO BANCSHARES COM",
-        "symbol": "TCBK"
     },
     {
         "name": "TACTILE SYS TECHNOLOGY INC COM",
