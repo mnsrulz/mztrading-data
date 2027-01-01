@@ -89521,5 +89521,6 @@
             "symbol": "FLR",
             "dt": "2027-01-01"
         }
-    ]
+    ],
+    "openInterestAnomalyUrl": "https://github.com/mnsrulz/mztrading-data/releases/download/DATA_2027-01-01/options_cboe_oi_anomaly.parquet"
 }
